@@ -1,0 +1,123 @@
+{
+  "kit": "here-is-no-story-assets",
+  "schema": 2,
+  "version": "v1",
+  "codec": "Opus 96k VBR · 48kHz stereo（母带直编，透明档）",
+  "tiers": {
+    "bgm": "背景音乐：长文件，只在云端；取不到就静音，不影响玩",
+    "sfx": "音效：短文件，云端一份＋卡内一份（48k）作断网兜底"
+  },
+  "note": "卡按版本标签钉死拉取；母带不入仓。",
+  "tracks": [
+    {
+      "tier": "bgm",
+      "slug": "seamonster",
+      "title": "海怪",
+      "note": "梦中梦 · 八音盒（播一次，不循环）",
+      "file": "bgm/seamonster.opus",
+      "bytes": 2462471,
+      "seconds": 162.2,
+      "sha256": "abaf58179ccea2fcfe05a40934f25cda9f35d28e70f6269f9d45e7a56ccad820",
+      "in_card": false
+    },
+    {
+      "tier": "bgm",
+      "slug": "binding",
+      "title": "装订之夜",
+      "note": "终章",
+      "file": "bgm/binding.opus",
+      "bytes": 2063727,
+      "seconds": 149.7,
+      "sha256": "8b89a69e252f5779d8f4e7b04ed3b168fc57a9940437597e7d65346673eb2935",
+      "in_card": false
+    },
+    {
+      "tier": "bgm",
+      "slug": "forge",
+      "title": "共创",
+      "note": "开局 · 叙事学家对话",
+      "file": "bgm/forge.opus",
+      "bytes": 1877574,
+      "seconds": 126.3,
+      "sha256": "56167f95876e98d7bc2f35f3cdde7d4fe8de08f2fdb09378354cd1b02965f7d2",
+      "in_card": false
+    },
+    {
+      "tier": "bgm",
+      "slug": "map",
+      "title": "舆图",
+      "note": "主图漫游 · 基底",
+      "file": "bgm/map.opus",
+      "bytes": 1468417,
+      "seconds": 108.3,
+      "sha256": "1e1f1c5478ab06092943f061ec7cda730f30c0c4ba126f13ae2453c47a0c7c96",
+      "in_card": false
+    },
+    {
+      "tier": "bgm",
+      "slug": "day",
+      "title": "昼循环",
+      "note": "骑士岛 · 白天",
+      "file": "bgm/day.opus",
+      "bytes": 1443441,
+      "seconds": 102.8,
+      "sha256": "9d124d7e61c122f89598823ee53a7a1fbaf8858e55de61637e478d8a2c4a5daa",
+      "in_card": false
+    },
+    {
+      "tier": "bgm",
+      "slug": "night",
+      "title": "夜循环",
+      "note": "骑士岛 · 夜里",
+      "file": "bgm/night.opus",
+      "bytes": 1108599,
+      "seconds": 76.9,
+      "sha256": "de4089a36dbf8431f5176ef654ffe80f6b57fa5c34a775dea62cc28ea8198137",
+      "in_card": false
+    },
+    {
+      "tier": "sfx",
+      "slug": "seacall",
+      "title": "海鸣",
+      "note": "骑士岛 · 海的声音",
+      "file": "sfx/seacall.opus",
+      "bytes": 228639,
+      "seconds": 18.1,
+      "sha256": "7725f696291a46cb329f8e505eb3c3c0d7de3280af024dfdc27624c3cb9f10d2",
+      "in_card": true
+    },
+    {
+      "tier": "sfx",
+      "slug": "defocus",
+      "title": "失焦",
+      "note": "收束 · 主线催逼",
+      "file": "sfx/defocus.opus",
+      "bytes": 156269,
+      "seconds": 11.8,
+      "sha256": "a4e8bb6769075e296e6f951c9012098c07a77c4f636acf7424439e31c42ef97d",
+      "in_card": true
+    },
+    {
+      "tier": "sfx",
+      "slug": "pending",
+      "title": "悬稿",
+      "note": "判定时刻 · 掷骰剧场",
+      "file": "sfx/pending.opus",
+      "bytes": 126184,
+      "seconds": 11.4,
+      "sha256": "ed6de87fe733c9bbcfb49ed57cf9eebb9e1b34b5a6efb760f81a0bf95c7d0637",
+      "in_card": true
+    },
+    {
+      "tier": "sfx",
+      "slug": "bell",
+      "title": "钟鼓",
+      "note": "定典时刻",
+      "file": "sfx/bell.opus",
+      "bytes": 108724,
+      "seconds": 7.8,
+      "sha256": "7a7dffa026c95fe6609b2a7d78280712bee72f155983e4d83987501fa0d0e5bc",
+      "in_card": true
+    }
+  ]
+}
